@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "albanian-stt-eval"
+version = "0.1.0"
+description = "Word error rate for Albanian speech-to-text on real phone calls, with a blind A/B re-listen"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ergi Aliko" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+stt-score = "stt_eval.score:main"
+stt-relisten = "stt_eval.relisten:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stt_eval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/stt_eval/relisten.py" = ["E501"]  # the A/B page is one HTML string

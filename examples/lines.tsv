@@ -1,0 +1,9 @@
+id	group	split	said	live	rehear
+1	call-a	dev	Po, dërgoje nesër.	Po, dërgoje nesër.	Po, dërgoje nesër.
+2	call-a	dev	Jo, nuk e dua tani.	Jo, e dua tani.	Jo, nuk e dua tani.
+3	call-b	dev	Sa kushton në muaj?	Sa kushton në muaj?	Sa kushtojnë në muaj?
+4	call-c	test	Merrmë pas orës pesë.	Merrmë pas orës tre.	Merrmë pas orës pesë.
+5	call-c	test	Po.	Po.	Po, po.
+6	call-d	test	Kam një filtër në shtëpi.	Kam një filtër në shpi.	Kam një filtër në shtëpi.
+7	call-d	test	S'kam kohë sot.	Kam kohë sot.	S'kam kohë sot.
+8	call-e	test	-	Alo?	Alo, alo?
